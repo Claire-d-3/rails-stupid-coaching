@@ -8,3 +8,14 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+.form-style {
+  display: flex;
+}
+
+.answer-yellow {
+  background-color: beige;
+}
+
+.container-ask {
+  text-align: center;
+}
